@@ -7,7 +7,7 @@ This repository contains the Docusaurus-based documentation that powers https://
 Quick highlights
 
 - Written with Docusaurus v3
-- Served from the custom domain: `docs.busiman.in` (CNAME is included)
+- Served from the custom domain: `docs.busiman.org` (CNAME is included)
 - License: MIT — see `LICENSE`
 
 Requirements
@@ -54,7 +54,7 @@ npm run deploy
 
 Custom domain
 
-- This project uses `docs.busiman.in`. A `static/CNAME` file is present so GitHub Pages will keep the custom domain after deploy.
+- This project uses `docs.busiman.org`. A `static/CNAME` file is present so GitHub Pages will keep the custom domain after deploy.
 - Ensure your DNS has a CNAME record for `docs` pointing to `Busiman-official.github.io` (or the correct GitHub Pages target) and that GitHub Pages shows the custom domain as configured.
 
 Contributing
@@ -75,6 +75,6 @@ License
 
 Contact
 
-- For general inquiries or maintainers, email: hello@busiman.in (replace with preferred contact).
+- For general inquiries or maintainers, email: team@busiman.org (replace with preferred contact).
 
 Thank you for helping improve Busiman documentation — contributions are welcome and appreciated.
