@@ -2,7 +2,7 @@
 
 Official documentation site for Busiman — an all-in-one business management platform (https://busiman.org).
 
-This repository contains the Docusaurus-based documentation that powers https://docs.busiman.in.
+This repository contains the Docusaurus-based documentation that powers https://docs.busiman.org.
 
 Quick highlights
 
